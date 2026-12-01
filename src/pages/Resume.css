@@ -663,6 +663,18 @@
     margin-bottom: 0.22rem;
     orphans: 2;
     widows: 2;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* When a job splits across pages, keep at least two bullets on each
+     side: the header never sits above a lone bullet at the foot of a
+     page, and the job never ends with one stray bullet on the next.
+     Bullets themselves never split mid-sentence (above). */
+  .job-bullets li:nth-child(2),
+  .job-bullets li:last-child {
+    break-before: avoid;
+    page-break-before: avoid;
   }
 
   /*
@@ -695,7 +707,7 @@
   }
 
   .resume-paper[data-variant="platform-lead"] .resume-main {
-    zoom: 1.08;
+    zoom: 1.06;
   }
 }
 
