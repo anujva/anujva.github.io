@@ -60,7 +60,7 @@ const resumeDataPlatformLead = {
       title: "Executive Director",
       company: "Wissen Technology",
       location: "Mumbai Metropolitan Area",
-      date: "2026 - Present",
+      date: "Jun 2026 - Present",
       bullets: [
         "Leading Platform Engineering for Wissen's product platform: multi-account AWS landing zone vended through OpenTofu, immutable infrastructure with Packer-built golden AMIs, and HashiCorp Nomad for workload orchestration.",
         "Built a Go CLI that renders a single wissen.yaml manifest into Nomad jobs, Consul intentions, and CI deploy workflows. Every internal service deploys through it, no hand-written HCL.",
@@ -73,7 +73,7 @@ const resumeDataPlatformLead = {
       title: "Staff Engineer & Team Lead, Developer Experience",
       company: "Thumbtack",
       location: "Remote",
-      date: "2024 - March 2026",
+      date: "2024 - Mar 2026",
       bullets: [
         "Delivered an AI platform in Slack and the web UI for cross-codebase Q&A, automated code reviews, and change request creation. I built the whole thing: LLM orchestration, RAG indexing, the React frontend, and the Slack integration.",
         "Rolled out 6 agentic coding tools (GitHub Copilot Agents, Claude Code, OpenCode, and others) across 100+ engineers. Designed the evaluation framework, led vendor selection, and hit 96% developer adoption in the first rollout cycle.",
@@ -101,7 +101,7 @@ const resumeDataPlatformLead = {
       title: "Senior Software Engineer, Online Services",
       company: "Thumbtack",
       location: "San Francisco, CA",
-      date: "2018 - 2020",
+      date: "May 2018 - 2020",
       bullets: [
         "Led full-stack microservices migration of the Users service from the PHP monolith to Golang. Designed the API surface, built the backend, and coordinated frontend integration across consumer and pro experiences.",
         "Built Golang service frameworks with built-in middleware (auth, rate limiting, observability) adopted across Thumbtack's 40+ microservice fleet.",
@@ -114,7 +114,7 @@ const resumeDataPlatformLead = {
       title: "Senior Software Engineer",
       company: "GE Digital",
       location: "San Ramon, CA",
-      date: "2016 - 2018",
+      date: "Jul 2016 - Jun 2018",
       bullets: [
         "Delivered edge-to-cloud platform features: Chef-based bootstrapping of dockerized microservices on edge VMs, MQTT-secured communication back to the cloud, and real-time CDC ingestion from SQL Server.",
         "Improved initial data ingestion for 25GB datasets from 8-12 hours to under 1 hour with compression and byte serialization, which meant industrial customers got onboarded faster.",
@@ -126,7 +126,7 @@ const resumeDataPlatformLead = {
       title: "Software Engineer",
       company: "American Express",
       location: "New York",
-      date: "2016",
+      date: "Jan 2016 - Jul 2016",
       hideInPrint: true,
       bullets: [
         "Built a Spring Web Application for customer service representatives to service loan account requests as part of the Commercial Lending Platform (CLP) effort.",
@@ -138,7 +138,7 @@ const resumeDataPlatformLead = {
       title: "Senior Software Engineer",
       company: "Securonix Solutions",
       location: "Dallas, TX",
-      date: "2014 - 2016",
+      date: "Mar 2014 - Jan 2016",
       bullets: [
         "Built full-stack features on the Securonix SIEM platform: a Grails backend with a JavaScript/jQuery frontend for the security analytics dashboards enterprise SOC teams used to detect and investigate threats.",
         "Built the Log Simulator, a full-stack application with a configuration frontend and a statistical simulation backend that generated realistic log streams from compliance systems (DLP, IAM, endpoint protection) at configurable rates. Teams across the company used it to test the SIEM platform against scenarios like data exfiltration and insider threats.",

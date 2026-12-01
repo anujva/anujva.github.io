@@ -69,7 +69,7 @@ const resumeDataSecurity = {
       title: "Executive Director",
       company: "Wissen Technology",
       location: "Mumbai Metropolitan Area",
-      date: "2026 - Present",
+      date: "Jun 2026 - Present",
       bullets: [
         "Leading Platform Engineering for Wissen's product platform: multi-account AWS landing zone vended through OpenTofu, immutable infrastructure with Packer-built golden AMIs, and HashiCorp Nomad for workload orchestration.",
         "Rolled out a Consul service mesh with default-deny ACLs and mTLS: services need explicit intentions to talk, and nothing on the east-west path is plaintext.",
@@ -81,7 +81,7 @@ const resumeDataSecurity = {
       title: "Staff Engineer, Developer Experience",
       company: "Thumbtack",
       location: "Remote",
-      date: "2024 - March 2026",
+      date: "2024 - Mar 2026",
       bullets: [
         "Rolled out 6 agentic coding tools across engineering, each behind the same guardrails: scoped permissions, secret-filtering shim layers, and sandboxed execution.",
         "Built an isolated cloud dev environment where engineers spin up resources like PostgreSQL with one click. Per-environment IAM boundaries keep dev resources away from production data.",
@@ -107,7 +107,7 @@ const resumeDataSecurity = {
       title: "Senior Software Engineer, Online Services",
       company: "Thumbtack",
       location: "San Francisco, CA",
-      date: "2018 - 2020",
+      date: "May 2018 - 2020",
       bullets: [
         "Architected service mesh using Envoy so engineers could spin up network-isolated instances of their microservices in dev/staging, under the same mTLS and access policies as production.",
         "Led the microservices migration of the Users service from the PHP monolith to Golang, and drew the service-level authentication and authorization boundaries in the process.",
@@ -120,7 +120,7 @@ const resumeDataSecurity = {
       title: "Senior Software Engineer",
       company: "GE Digital",
       location: "San Ramon, CA",
-      date: "2016 - 2018",
+      date: "Jul 2016 - Jun 2018",
       bullets: [
         "Wrote Chef bootstrapping scripts that deployed dockerized microservices to edge VMs. Those VMs talked to the cloud over MQTT with TLS and certificate-based device authentication.",
         "Designed edge-to-cloud real-time ingestion for CDC datasets from SQL Server, with encrypted transit and access-controlled cloud endpoints.",
@@ -131,7 +131,7 @@ const resumeDataSecurity = {
       title: "Software Engineer",
       company: "American Express",
       location: "New York",
-      date: "2016",
+      date: "Jan 2016 - Jul 2016",
       bullets: [
         "Built a Spring Web Application for customer service representatives to service loan account requests, under American Express's financial security and compliance requirements.",
         "Contributed to the breakdown of monolithic architecture into microservices, establishing service boundaries aligned with PCI-DSS data isolation requirements.",
@@ -141,7 +141,7 @@ const resumeDataSecurity = {
       title: "Senior Software Engineer",
       company: "Securonix Solutions",
       location: "Dallas, TX",
-      date: "2014 - 2016",
+      date: "Mar 2014 - Jan 2016",
       bullets: [
         "Integrated SAML SSO into the security analytics platform so customers could use federated identity and single sign-on across their deployments.",
         "Implemented a clustering algorithm that flagged beaconing behavior on network endpoints, the pattern threat hunters look for in command-and-control traffic.",
