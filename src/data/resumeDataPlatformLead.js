@@ -148,7 +148,7 @@ const resumeDataPlatformLead = {
       ],
     },
     {
-      title: "Director",
+      title: "Director & Lead Software Developer",
       company: "Sketch Lounge Web Services Pvt. Ltd.",
       location: "India",
       date: "Apr 2010 - Aug 2011",
@@ -161,8 +161,8 @@ const resumeDataPlatformLead = {
       ],
     },
     {
-      title: "Software Engineer",
-      company: "Infosys Technologies Pvt. Ltd.",
+      title: "Systems Engineer",
+      company: "Infosys Technologies Ltd.",
       location: "Pune, India",
       date: "Sep 2008 - Apr 2010",
       hideInPrint: true,
